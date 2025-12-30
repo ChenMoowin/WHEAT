@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.WHEAT" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/wheat_primary</item>
+        <item name="colorPrimaryVariant">@color/wheat_dark</item>
+        <item name="colorOnPrimary">@color/charcoal</item>
+        <item name="colorSecondary">@color/accent_orange</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor">@color/wheat_dark</item>
+    </style>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="wheat_primary">#F5DEB3</color> <!-- 小麦色 -->
+    <color name="wheat_dark">#D2B48C</color>
+    <color name="accent_orange">#FF8C00</color> <!-- 活力橙 -->
+    <color name="charcoal">#333333</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
