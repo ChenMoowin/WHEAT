@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp"
+    android:background="@color/white">
+
+    <!-- 页面标题 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="周边美食地图"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/charcoal"
+        android:layout_marginBottom="30dp"/>
+
+    <!-- 这是一个地图占位图，模拟地图显示区域 -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="250dp"
+        android:src="@drawable/ic_launcher_background"
+        android:scaleType="centerCrop"
+        android:background="#EEEEEE"
+        android:layout_marginBottom="30dp"/>
+
+    <!-- 【关键修复】这就是你报错缺失的按钮 -->
+    <Button
+        android:id="@+id/btn_open_real_map"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="打开地图应用搜索美食"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/wheat_dark"
+        android:elevation="4dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="点击将跳转至高德/百度地图"
+        android:textSize="12sp"
+        android:textColor="#999999"
+        android:layout_marginTop="10dp"/>
+
+</LinearLayout>
